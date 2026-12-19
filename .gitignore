@@ -7,3 +7,9 @@ node_modules/
 *.pdf
 .vscode/
 .idea/
+
+# Fichiers de prospection et sauvegardes hors publication
+*.json
+*.csv
+*.xlsx
+ReKard-Bruxelles.html
