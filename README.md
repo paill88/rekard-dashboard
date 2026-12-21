@@ -1,9 +1,15 @@
-# ReKard Dashboard · 0.2
-Carte interactive Leaflet et OpenStreetMap. Ouvrir index.html dans un navigateur connecté. La publication ne contient aucun prospect. L'ancien jeu de démo reste isolé dans la clé rekard42. La campagne utilise rekardPilot dans le stockage de ce navigateur.
+# ReKard Dashboard · 0.3
 
-1. Carte → Importer → choisir Bruxelles-20.json depuis un dossier privé. Ne jamais déposer ce fichier sur Pages.
-2. Cliquer sur Localiser et confirmer la transmission des adresses publiques au service de géolocalisation de Digitaal Vlaanderen. Les pastilles sombres regroupent les fiches par zone ou proximité. Vérifier les numéros sur place. Si besoin utiliser Placer sur la carte.
-3. Cliquer sur un commerce, consulter ses sources, valider une visite. Aucun accès partagé. Les exports contiennent des données internes. Pas de secrets, contrats ou informations sensibles sur cette version.
-4. Le bouton Localiser utilise le filtre courant. Les adresses incomplètes peuvent rester à positionner. La zone Louise inclut des commerces de Bruxelles-Ville. Lausanne reste sans jeu de données.
+[Ouvrir la carte](https://paill88.github.io/rekard-dashboard/)
 
-Dépendances externes : https://leafletjs.com/ ; https://www.openstreetmap.org/copyright ; https://geo.api.vlaanderen.be/geolocation/ . Les agents, tarifs, calendriers et documents restent des démonstrations. Ni géolocalisation de l'utilisateur ni synchronisation serveur.
+Le site intègre 100 établissements publics. Bruxelles et sa région comptent 50 adresses, Lausanne 50. Une même enseigne peut avoir plusieurs points de vente. Aucun fichier ni accès à la localisation du visiteur n’est nécessaire.
+
+- Sélectionner une ville, rechercher une enseigne ou filtrer par quartier et par secteur. Un changement de ville réinitialise les filtres.
+- Ouvrir une fiche depuis la liste ou la carte. Les icônes sombres indiquent les établissements à qualifier. Les décalages entre les icônes et les points servent à distinguer les adresses proches.
+- Les données de suivi, les ajouts et les corrections restent dans ce navigateur sous la clé rekardPilot. Les anciennes fiches de la campagne initiale sont rapprochées par nom et adresse. Les données privées restent facultatives dans Paramètres. Ne jamais déposer de notes, de contrats ou d’exports sur le dépôt public.
+
+## Sources et limites
+
+Les fiches contiennent des liens de consultation. Les repères proviennent de [MAPS.ME](https://fr.maps.me/) et des [adresses belges](https://github.com/LJPc-solutions/Belgische-adressen-en-postcodes). Fond de carte et données © [contributeurs OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL. Affichage avec [Leaflet](https://leafletjs.com/). Contrôler les entrées, les horaires et l’activité avant déplacement. Les secteurs géographiques sont des regroupements de prospection.
+
+La carte utilise Internet. Les agents, tarifs, calendriers et documents restent des démonstrations. Aucune synchronisation du suivi entre navigateurs.
